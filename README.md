@@ -20,7 +20,19 @@ A web-based platform that allows organizations and communities to run secure, us
 
 ## Live Demo
 
-[https://voting.nasiyetech.com/hellow/voter](https://voting.nasiyetech.com/hellow/voter)
+- **Voter Demo:** [https://voting.nasiyetech.com/hellow/voter](https://voting.nasiyetech.com/hellow/voter)
+- **Admin Demo:** [https://voting.nasiyetech.com/hellow/login](https://voting.nasiyetech.com/hellow/login)
+
+## Demo Login Credentials
+
+### Voter Demo
+- **Username:** abdi
+- **Password:** 1234
+
+### Admin Demo
+- *(Add the admin username and password here)*
+
+> These credentials are for demo purposes only. Please do not use them for any sensitive or production data.
 
 ## Note
 
